@@ -26,7 +26,7 @@ import VideoFileIcon from '@mui/icons-material/VideoFile';
 import AudioFileIcon from '@mui/icons-material/AudioFile';
 import ArchiveIcon from '@mui/icons-material/Archive';
 import Cargando from '../componentes/cargando';
-import { urlBackend } from './src/config/envs';
+import { urlBackend } from '../config/envs';
 
 const FUSEKI_ENDPOINT =`${urlBackend}/pgc_dataset/query`;
 const BASE_URI = 'http://example.org/pgc#';

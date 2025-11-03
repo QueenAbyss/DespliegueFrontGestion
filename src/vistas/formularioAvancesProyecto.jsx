@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { urlBackend } from './src/config/envs';
+import { urlBackend } from '../config/envs';
 
 import {
     TextField,

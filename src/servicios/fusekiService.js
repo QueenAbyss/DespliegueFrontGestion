@@ -1,5 +1,5 @@
 import SparqlClient from 'sparql-client-2';
-import { urlBackend } from './src/config/envs';
+import { urlBackend } from '../config/envs';
 
 const endpoint =`${urlBackend}/pgc_dataset/update`;
 const client = new SparqlClient(endpoint, {

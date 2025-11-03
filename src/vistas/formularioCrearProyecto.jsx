@@ -22,7 +22,7 @@ import { useCamposFormulario } from '../hook/useCamposFormulario.js';
 import { adminSupabase } from '../servicios/clienteAdminSupabase.js';
 import { publicSupabase } from '../servicios/clientePublicoSupabase.js';
 import Cargando from '../componentes/cargando';
-import { urlBackend } from './src/config/envs';
+import { urlBackend } from '../config/envs';
 
 
 // ============================
